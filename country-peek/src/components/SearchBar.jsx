@@ -1,4 +1,4 @@
-export default function SearchBar({ query, onQueryChange }) {
+function SearchBar({ query, onQueryChange }) {
   return (
     <div className="search-bar">
       <input
@@ -12,3 +12,5 @@ export default function SearchBar({ query, onQueryChange }) {
     </div>
   );
 }
+
+export default SearchBar;
